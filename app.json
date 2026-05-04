@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Daily Budget",
+    "slug": "daily-budget-count",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1f36"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dailybudget.app"
+    },
+    "android": {
+      "package": "com.dailybudget.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1f36"
+      },
+      "edgeToEdgeEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a7b52790-6219-4996-b8f0-2391adda24c5"
+      }
+    }
+  }
+}
